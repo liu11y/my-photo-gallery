@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>悦来 · 影集</title>
+    <style>
+        body {
+            font-family: "Helvetica Neue", Arial, sans-serif;
+            background-color: #f4f4f4; /* 日系低饱和度灰 */
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        h1 {
+            font-weight: 300;
+            letter-spacing: 2px;
+            margin-top: 50px;
+            color: #555;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            width: 100%;
+            margin-top: 40px;
+        }
+        .photo-card {
+            background: white;
+            padding: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+        }
+        .photo-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        /* 这里用占位图，以后你可以换成你 R2 里的链接 */
+        img {
+            width: 100%;
+            height: auto;
+            display: block;
+            filter: sepia(20%) contrast(90%); /* 模拟一点胶片感 */
+        }
+        .caption {
+            margin-top: 10px;
+            font-size: 0.9em;
+            color: #888;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Yuelai · Film Gallery</h1>
+    <p style="color: #999; font-size: 0.8rem;">记录重庆悦来的光影瞬间</p>
+
+    <div class="gallery">
+        <div class="photo-card">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" alt="示例图1">
+            <div class="caption">嘉陵江畔 · 2025</div>
+        </div>
+        <div class="photo-card">
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" alt="示例图2">
+            <div class="caption">清晨 · 雾</div>
+        </div>
+        <div class="photo-card">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" alt="示例图3">
+            <div class="caption">胶片模拟 · 柯达Gold200</div>
+        </div>
+    </div>
+
+</body>
+</html>
